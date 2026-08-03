@@ -8,7 +8,7 @@ def game_manager_menu():
     print("0. 게임매니저 종료")
     print("1. 게임 등록")
     print("2. 게임 목록")
-    print("3. 게임 정보 조회")
+    print("3. 게임 바로가기")
     print("4. 게임 삭제")
 
 def input_number():
@@ -21,9 +21,9 @@ def process(num):
         case 1:
             enroll_game()
         case 2:
-            game_list()
-        case 3:
             game_info()
+        case 3:
+            game_list()
         case 4:
             remove_game()
 
@@ -52,7 +52,7 @@ def enroll_game():
 
 # 게임 목록 조회
 def game_list():
-    print("[ - 게임 목록 - ]")
+    print("[ - 게임 바로가기 - ]")
     for index, game in enumerate(game_l):
         print(f"[{index}] - {game.name}")
 
@@ -65,9 +65,9 @@ def game_list():
 
 
 
-# 게임 정보 조회
+# 게임 목록 조회
 def game_info():
-    print("[ - 게임 정보 - ]")
+    print("[ - 게임 목록 - ]")
     for game in game_l:
         print(game)
 
